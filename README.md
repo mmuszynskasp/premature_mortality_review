@@ -67,7 +67,7 @@ The 19 Elicit exports, one per sample (block) of articles, combined in one sheet
 | `cause_list_sources.csv` | For the 26 cause-list articles, where the list comes from, with the evidence (coded value, or the PDF page and quotation). |
 | `included_articles.csv` | The table of Supplementary Material S7: each article's reference (authors, year, title, venue and DOI, checked against the PDF and Crossref), codes and descriptors, labelled as in the article, sorted by first author and year. |
 | `prisma_flow.csv` | The flow of articles as Figure 1 of the article reports it, one row per box. |
-| `excluded_articles.csv` | Every excluded article in the coded data, with its ground and, in `reported_as`, its place in Figure 1: 265 excluded at full-text assessment, 3 set aside before the full text was sought (not written in English), and 2 duplicate copies of included articles, counted among the copies not read. |
+| `excluded_articles.csv` | Every excluded article in the coded data, with its ground and, in `reported_as`, its place in Figure 1: 265 excluded at full-text assessment, 3 set aside as not written in English, and 2 duplicate copies of included articles, counted among the copies not read. |
 | `prisma_counts.csv`, `exclusion_grounds_all.csv`, `decisions_all.csv` | Decisions and grounds counted per sample (block). They count every decision row in the coded data, so their totals include the 3 articles set aside and the 2 duplicate copies, and one article excluded in two samples is counted twice. |
 | `discipline_by_dimension.csv` | Counts by discipline on all four dimensions. |
 
