@@ -1,0 +1,18 @@
+"stage","detail","n"
+"records identified","PubMed, Scopus and Web of Science, to July 2025",53470
+"duplicates removed","",20612
+"titles and abstracts screened","",32858
+"excluded at title and abstract screening","",13345
+"selected for full-text review","cluster-based purposive sampling",954
+"set aside before the full text was sought","medical",11
+"set aside before the full text was sought","not written in English",3
+"retrieved","",940
+"not read","duplicate copy of an article read under another identifier",4
+"not read","scanned document with no text layer",2
+"read in full","",934
+"excluded at full-text assessment","not operationalised",133
+"excluded at full-text assessment","clinical or disease-cohort setting",69
+"excluded at full-text assessment","medical subject, no population quantity",37
+"excluded at full-text assessment","review or commentary, no figure of its own",21
+"excluded at full-text assessment","population restriction is the criterion",5
+"included in the corpus","",669
