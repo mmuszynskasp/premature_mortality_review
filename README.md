@@ -13,7 +13,7 @@ It also records two descriptors of each article: its **discipline** and its **et
 
 The protocol was published in advance and is cited in the article's Methods. The search, the screening and the selection of the 954 articles for full-text review are described there and in the article's Methods.
 
-The article's appendices, S1 to S8, are in `appendices_S1-S8.pdf`: the PRISMA-ScR checklist (S1), the search strings (S2), the deviations from the protocol (S3), the protocol's dimensions mapped onto the review's (S4), the extraction columns (S5), the exclusions at full-text assessment (S6), the included articles (S7) and detailed results by dimension (S8).
+The article's appendices, S1 to S7, are in `appendices_S1-S7.pdf`: the PRISMA-ScR checklist (S1), the search strings (S2), the deviations from the protocol (S3), the protocol's dimensions mapped onto the review's (S4), the extraction columns (S5), the exclusions at full-text assessment (S6) and the included articles (S7).
 
 Everything else here is a copy of the review's working files. The article PDFs are not included, because they are copyrighted (see *What is not included*).
 
@@ -22,7 +22,7 @@ Everything else here is a copy of the review's working files. The article PDFs a
 
 ```
 README.md                  this file
-appendices_S1-S8.pdf       the article's appendices S1 to S8
+appendices_S1-S7.pdf       the article's appendices S1 to S7
 codebook/                  the Elicit prompts and the framework
 data/
   elicit/                  the raw Elicit exports, combined in one workbook
