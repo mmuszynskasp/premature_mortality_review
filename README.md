@@ -13,20 +13,23 @@ It also records two descriptors of each article: its **discipline** and its **et
 
 The protocol was published in advance and is cited in the article's Methods. The search, the screening and the selection of the 954 articles for full-text review are described there and in the article's Methods.
 
-Everything here is a copy of the review's working files. The article PDFs are not included, because they are copyrighted (see *What is not included*).
+The article's appendices, S1 to S8, are in `appendices_S1-S8.pdf`: the PRISMA-ScR checklist (S1), the search strings (S2), the deviations from the protocol (S3), the protocol's dimensions mapped onto the review's (S4), the extraction columns (S5), the exclusions at full-text assessment (S6), the included articles (S7) and detailed results by dimension (S8).
+
+Everything else here is a copy of the review's working files. The article PDFs are not included, because they are copyrighted (see *What is not included*).
 
 
 ## Layout
 
 ```
 README.md                  this file
+appendices_S1-S8.pdf       the article's appendices S1 to S8
 codebook/                  the Elicit prompts and the framework
 data/
   elicit/                  the raw Elicit exports, combined in one workbook
   coded/                   the coded data and the derived files
 ```
 
-Article ids have the form `s1art###` or `s2art###`. They are internal to the data: Supplementary Material S7 of the article and `included_articles.csv` list the articles by reference, without ids.
+Article ids have the form `s1art###` or `s2art###`. They are internal to the data: Appendix S7 and `included_articles.csv` list the articles by reference, without ids.
 
 The two reviewers are identified as **R1** and **R2**:
 
@@ -43,7 +46,7 @@ Some notes record that a decision was drafted by an AI assistant under R2's dele
 | `elicit_prompts.md` | The instructions given to Elicit for each of the eleven extraction columns, verbatim, as last used. |
 | `FRAMEWORK.md` | The framework: the dimensions, the levels of each, the standards, the coding rules and a dated log of coding rulings. It is authoritative on definitions. |
 
-Supplementary Material S5 of the article gives each column's question and terms in short.
+Appendix S5 gives each column's question and terms in short.
 
 
 ## Data
@@ -65,7 +68,7 @@ The 19 Elicit exports, one per sample (block) of articles, combined in one sheet
 | `principles_all.csv` | The ethical framing descriptor: the group of the principle an article names (`principle_group`). |
 | `article_flags.csv` | Per-article flags reported in the Results: a second identification rule, a preventable second rule, a criterion recovered from the measurement, the source of a cause list, and the source or reason given for a fixed age. |
 | `cause_list_sources.csv` | For the 26 cause-list articles, where the list comes from, with the evidence (coded value, or the PDF page and quotation). |
-| `included_articles.csv` | The table of Supplementary Material S7: each article's reference (authors, year, title, venue and DOI, checked against the PDF and Crossref), codes and descriptors, labelled as in the article, sorted by first author and year. |
+| `included_articles.csv` | The table of Appendix S7: each article's reference (authors, year, title, venue and DOI, checked against the PDF and Crossref), codes and descriptors, labelled as in the article, sorted by first author and year. |
 | `prisma_flow.csv` | The flow of articles as Figure 1 of the article reports it, one row per box. |
 | `excluded_articles.csv` | Every excluded article in the coded data, with its ground and, in `reported_as`, its place in Figure 1: 265 excluded at full-text assessment, 3 set aside as not written in English, and 2 duplicate copies of included articles, counted among the copies not read. |
 | `prisma_counts.csv`, `exclusion_grounds_all.csv`, `decisions_all.csv` | Decisions and grounds counted per sample (block). They count every decision row in the coded data, so their totals include the 3 articles set aside and the 2 duplicate copies, and one article excluded in two samples is counted twice. |
@@ -89,14 +92,14 @@ The data keep the internal values used during coding. The article uses these nam
 | `fixed value` | fixed external value |
 | `own statistic` | the population's own statistic |
 | `other population` (standard) | another actual population |
-| `prototype`, `prototype_family` | not used in the article (an earlier device, dropped; see S3) |
+| `prototype`, `prototype_family` | not used in the article (an earlier device, dropped; see Appendix S3) |
 
 `included_articles.csv` already uses the article's names.
 
 
 ## What is not included
 
-- **The PDFs of the articles read in full:** they are copyrighted. The articles are identified in S7 of the article and in `included_articles.csv`, with DOIs where available.
+- **The PDFs of the articles read in full:** they are copyrighted. The articles are identified in Appendix S7 and in `included_articles.csv`, with DOIs where available.
 - **The search results and the Rayyan screening of titles and abstracts:** these are described in the protocol.
 - **The R code** that processed the exports and derived the variables, and the working notes and drafts used during the review.
 
