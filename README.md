@@ -61,7 +61,6 @@ The 19 Elicit exports, one per sample (block) of articles, combined in one sheet
 | File | Contents |
 |---|---|
 | `coded_all.csv` | One row per included article and sample (670 rows, 669 articles; one article was drawn twice). It holds the extracted and corrected answer to every column: `s1_term` (discipline), `a1_term` (identification form), `a2_term`, `b1_code`, `b2_term`, `d1_term`/`d1_code`, `e1_given`/`e1_code` (principle named), `e2_*`, `f1_*` and `f2_term`. It combines the processed exports of all samples, with the screening decisions and corrections applied, and the codes of the articles coded by reading the PDF; it was never edited by hand. |
-| `quotes_all.csv` | The supporting quotation for every answer. |
 | `identification_standard_all.csv` | The identification standard of each article (`id_standard`), with the rule that derived it. |
 | `extent_level_all.csv` | Every extent form at which an article reports a figure (`level`), with its quantification. |
 | `extent_standard_all.csv` | The extent standard of each extent form an article reports. |
